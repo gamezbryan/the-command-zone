@@ -144,6 +144,20 @@ h3 {
     border-radius: 12px;
 }
 
+/* Styling the links to my personal deck lists */
+
+.deck-link {
+    display: inline-block;
+    color: #e5c477;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.deck-link:hover {
+    color: white;
+    text-decoration: underline;
+}
+
 /* Footer */
 
 footer {
