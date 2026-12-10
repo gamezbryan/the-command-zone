@@ -133,6 +133,17 @@ h3 {
     border-left-color: #d5d8e1;
 }
 
+/* Controls the size and appearance of my card images */
+
+.commander-card img {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+    border-radius: 12px;
+}
+
 /* Footer */
 
 footer {
