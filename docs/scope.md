@@ -28,8 +28,6 @@ I want the website to feature a homepage showcasing my three commanders and a se
 
 - Provide links to my personal Moxfield deck lists.
 
-- Provide my Discord username for visitors interested in playing Commander with me.
-
 - Maintain a public GitHub repository containing all required project management documentation and website files.
 
 ## Exclusions
@@ -58,7 +56,6 @@ I want the website to feature a homepage showcasing my three commanders and a se
 - Each of the three Commander decks has a dedicated section describing its strategy, notable win conditions, and weaknesses.
 - Both pages use the same external CSS stylesheet and maintain a consistent visual design.
 - All Moxfield links direct visitors to their respective deck lists.
-- The website provides my Discord username for visitors interested in playing Commander.
 - The website displays properly on desktop and mobile devices.
 - The public GitHub repository contains a professional README.md and a docs/ directory containing scope.md, plan.md, and retrospective.md.
 - The README.md explains the project's purpose and contains links to the live website and documentation folder.
@@ -80,4 +77,13 @@ I want the website to feature a homepage showcasing my three commanders and a se
 | Project Manager and Developer | Approved |
 | Instructor and Key Stakeholder | Pending Review |
 
-The project scope will be revised as necessary based on peer feedback and instructor guidance. Any significant changes to the established scope will be evaluated for their impact on time, quality, and budget before implementation.
+The project scope will be revised as necessary based on peer feedback and instructor guidance. 
+Any significant changes to the established scope will be evaluated for their impact on time, quality, 
+and budget before implementation.
+
+## Scope Revision
+
+Discord contact information was removed from the final
+deliverables to maintain professionalism and personal privacy.
+This change does not affect the primary purpose, functionality,
+budget, or completion deadline of the project.
