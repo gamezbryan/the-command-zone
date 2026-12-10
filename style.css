@@ -1,0 +1,159 @@
+
+/* General website style */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #10141c;
+    color: #e2e5eb;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Header and navigation */
+
+header {
+    background-color: #1c2432;
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom: 2px solid #e5c477;
+}
+
+header h1 {
+    color: #e5c477;
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: #e5c477;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* Main content */
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+h2 {
+    color: #e5c477;
+}
+
+h3 {
+    color: #e5c477;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+/* Commander cards, giving the commanders their own color too */
+
+.commander-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.commander-card {
+    background-color: #1c2432;
+    border-radius: 10px;
+    padding: 20px;
+    border-top: 4px solid #e5c477;
+}
+
+.commander-card:nth-child(1) {
+    border-top-color: #67a98b;
+}
+
+.commander-card:nth-child(2) {
+    border-top-color: #649bd8;
+}
+
+.commander-card:nth-child(3) {
+    border-top-color: #d5d8e1;
+}
+
+.commander-card a {
+    display: inline-block;
+    background-color: #e5c477;
+    color: #10141c;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.commander-card a:hover {
+    background-color: white;
+}
+
+/* Deck strategy page */
+
+.deck-details {
+    background-color: #1c2432;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    border-left: 4px solid #e5c477;
+}
+
+.deck-type {
+    color: #b9c2d0;
+    font-style: italic;
+}
+
+#doctor {
+    border-left-color: #67a98b;
+}
+
+#madison {
+    border-left-color: #649bd8;
+}
+
+#noyan {
+    border-left-color: #d5d8e1;
+}
+
+/* Footer */
+
+footer {
+    background-color: #1c2432;
+    text-align: center;
+    padding: 20px;
+    border-top: 2px solid #e5c477;
+}
+
+/* Mobile device styling */
+
+@media (max-width: 768px) {
+    .commander-grid {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+}
